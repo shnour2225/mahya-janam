@@ -39,8 +39,8 @@ const message = messageBlocks
   .join(' ');
 const wordCount = message.split(/\s+/).filter(Boolean).length;
 
-if (wordCount < 110 || wordCount > 130) {
-  throw new Error(`شمار واژه‌های نامه ${wordCount} است؛ باید بین ۱۱۰ تا ۱۳۰ باشد.`);
+if (wordCount < 170 || wordCount > 210) {
+  throw new Error(`شمار واژه‌های نامه ${wordCount} است؛ باید بین ۱۷۰ تا ۲۱۰ باشد.`);
 }
 
 if ((letter.match(/<audio\b/g) ?? []).length !== 1) throw new Error('صفحه باید دقیقاً یک عنصر audio داشته باشد.');

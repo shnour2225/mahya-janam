@@ -10,7 +10,7 @@ The locked route opens on a single warm-cream screen with an illustrated sealed 
 1. `opening` — the dedication and compact song control beside the large `we/2.jpg`. One screen where it fits. The hero enters once.
 2. `lyrics` — the two supplied lyric lines on burgundy beside `we/1.jpg` and `we/3.jpg`. The word-highlight moment stays on the lyrics only.
 3. `world` — «در این جهان بی کران، تنها تویی جهان من» above an asymmetric pair, `we/4.jpg` and `we/5.jpg`.
-4. `letter` — the unchanged 116-word note in two reading spreads, paired with `we/6.jpg` and `we/7.jpg`.
+4. `letter` — the note in two reading spreads, paired with `we/6.jpg` and `we/7.jpg`. The first recalls the film in the car; the second recalls the embrace before the original closing.
 5. `longing` — «خواستنت تمنای هر رگ» above the three-print composition of `we/8.jpg`, `we/9.jpg`, and `we/10.jpg`.
 6. `ending` — `we/11.jpg` across the closing screen, with the dedication on solid aubergine for contrast. On phones the complete photo sits above the dedication.
 
